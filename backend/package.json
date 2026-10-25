@@ -1,0 +1,29 @@
+{
+  "name": "rt-xids-orchestration",
+  "version": "1.0.0",
+  "description": "Node.js orchestration server for RT-XIDS — ML inference, LLM explanations, and Socket.IO streaming",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "simulate": "node simulator.js",
+    "test:gemini": "node scripts/test-gemini.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "intrusion-detection",
+    "socket.io",
+    "fastapi"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^2.27.0",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
