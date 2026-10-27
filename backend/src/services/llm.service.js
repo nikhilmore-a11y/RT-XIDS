@@ -3,14 +3,14 @@
  * =================================================
  * Uses the official @google/genai SDK (Gemini Developer API).
  *
- * Environment (loaded via ./env.js):
+ * Environment (loaded from backend/.env via ../../env.js):
  *   LLM_PROVIDER — must be "gemini"
  *   LLM_MODEL    — e.g. gemini-flash-latest (see ListModels for your key)
  *   LLM_API_KEY  — Gemini API key (also accepts GEMINI_API_KEY)
  *   LLM_TIMEOUT_MS — optional, default 30000
  */
 
-require("./env");
+require("../../env");
 
 const { GoogleGenAI } = require("@google/genai");
 
