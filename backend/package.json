@@ -2,9 +2,9 @@
   "name": "rt-xids-orchestration",
   "version": "1.0.0",
   "description": "Node.js orchestration server for RT-XIDS — ML inference, LLM explanations, and Socket.IO streaming",
-  "main": "server.js",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node src/server.js",
     "simulate": "node simulator.js",
     "test:gemini": "node scripts/test-gemini.js"
   },

@@ -5,7 +5,7 @@
 require("../env");
 
 const { GoogleGenAI } = require("@google/genai");
-const { resolveLlmModel } = require("../llm_service");
+const { resolveLlmModel } = require("../src/services/llm.service");
 
 async function main() {
   const apiKey = (process.env.LLM_API_KEY || process.env.GEMINI_API_KEY || "").trim();
