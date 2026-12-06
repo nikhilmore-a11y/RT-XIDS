@@ -59,8 +59,16 @@ npm start
 
 It listens at `http://localhost:5000`.
 
-### 3. Replay sample traffic
+### 3. Start the Frontend Dashboard
 
+```powershell
+cd frontend
+npm run dev
+```
+
+The SOC dashboard opens at `http://localhost:3000`. It connects via Socket.IO to the backend, rendering real-time traffic statistics, SHAP feature attributions, and Gemini AI explanations.
+
+### 4. Replay sample traffic
 
 ```powershell
 cd backend
